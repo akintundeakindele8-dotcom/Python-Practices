@@ -1,0 +1,9 @@
+import math
+def convert_tempurature():
+	for values in range(0, 100):
+		farenheit = (9 / 5) * values + 32
+		print(f'{values:>5}{round(farenheit, 1):>25}')
+
+print(f'{"Tempurature in C"} {"Tempurature in F":>20}')
+print(convert_tempurature())	
+	
